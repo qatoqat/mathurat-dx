@@ -93,8 +93,8 @@ main {
 .choice { display: flex; align-items: center; gap: 10px; width: 100%; padding: 8px 10px; border-radius: 8px; }
 .choice:hover { background: var(--line); }
 .choice.on { color: var(--accent); font-weight: 600; }
-.swatch { flex: none; width: 16px; height: 16px; border-radius: 50%; border: 1px solid color-mix(in srgb, var(--fg) 30%, transparent); }
-.swatch.system { background: linear-gradient(90deg, #fafafa 50%, #15181b 50%); }
+.swatch { position: relative; overflow: hidden; flex: none; width: 16px; height: 16px; border-radius: 50%; border: 1px solid color-mix(in srgb, var(--fg) 30%, transparent); }
+.swatch.system::before { content: ""; position: absolute; inset: -2px; background: linear-gradient(135deg, #fafafa 50%, #15181b 50%); }
 .swatch.light { background: #fafafa; }
 .swatch.dark { background: #15181b; }
 .swatch.sepia { background: #f4ecd8; }
